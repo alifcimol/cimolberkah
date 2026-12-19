@@ -1,0 +1,13 @@
+{
+  "name": "cimolberkah",
+  "short_name": "cimolberkah",
+  "lang": "id",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EAF1EE",
+  "theme_color": "#12332F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jadwal Sholat</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#12332F">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <form id="cityForm">
+      <label for="city">Kota</label>
+      <input id="city" type="text" autocomplete="off">
+      <button type="submit">Tampilkan</button>
+    </form>
+    <p id="dates"></p>
+  </header>
+
+  <section class="hero">
+    <p class="lead">Sholat berikutnya</p>
+    <h1 id="nextName">Memuat</h1>
+    <p class="clock" id="countdown">--:--:--</p>
+    <p id="nextTime"></p>
+  </section>
+
+  <ol id="list" class="times"></ol>
+
+  <section class="settings">
+    <label>Ingatkan
+      <select id="lead">
+        <option value="5">5</option>
+        <option value="10">10</option>
+        <option value="15">15</option>
+        <option value="30">30</option>
+      </select>
+      menit sebelum adzan
+    </label>
+    <label><input type="checkbox" id="sound"> Putar suara adzan saat waktu masuk</label>
+    <div class="actions">
+      <button id="enable" type="button">Aktifkan pengingat</button>
+      <button id="test" type="button" class="ghost">Tes suara</button>
+      <button id="stop" type="button" class="ghost" hidden>Hentikan adzan</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+</main>
+<audio id="adzan" src="adzan.mp3" preload="auto"></audio>
+<script src="app.js"></script>
+</body>
+</html>
